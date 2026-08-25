@@ -9,10 +9,10 @@ export function ExperiencePreview() {
         <img src={experienceImage} alt="A creative table with flowers, brushes and artist materials" loading="lazy" />
       </Reveal>
       <Reveal className="experience-copy">
-        <p className="eyebrow">Creative experiences</p>
-        <h2>Gather, notice,<br />and make.</h2>
-        <p>Creative experiences designed around flowers, scents and art. The first gatherings are now being shaped.</p>
-        <Link className="text-link" to="/experience">Explore experiences <span aria-hidden="true">↗</span></Link>
+        <p className="eyebrow">Story into practice</p>
+        <h2>Read. Notice.<br />Then make.</h2>
+        <p>從花藝、金箔與香氣中的一段真實經驗開始，再把其中的觀看與感受，帶進一場可以親自參與的創作練習。</p>
+        <Link className="text-link" to="/experience">Discover the three experiences <span aria-hidden="true">↗</span></Link>
       </Reveal>
     </section>
   )

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { instagramUrl } from '../../data/content'
 
 const navItems = [
   { label: 'About', to: '/about' },
@@ -53,7 +54,7 @@ export function Header() {
             transition={{ duration: 0.35 }}
           >
             <nav aria-label="Mobile navigation">
-              {[...navItems, { label: 'Instagram', to: '/#instagram' }].map((item, index) => (
+              {navItems.map((item, index) => (
                 <motion.div
                   key={item.label}
                   initial={{ opacity: 0, y: 24 }}
@@ -63,6 +64,13 @@ export function Header() {
                   <Link to={item.to} onClick={() => setOpen(false)}>{item.label}</Link>
                 </motion.div>
               ))}
+              <motion.div
+                initial={{ opacity: 0, y: 24 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.08 + navItems.length * 0.06, duration: 0.45 }}
+              >
+                <a href={instagramUrl} target="_blank" rel="noreferrer" onClick={() => setOpen(false)}>Instagram</a>
+              </motion.div>
             </nav>
             <p>Seeing · Feeling · Creating</p>
           </motion.div>

@@ -5,8 +5,10 @@ import { Header } from './components/layout/Header'
 import { ScrollToTop } from './components/layout/ScrollToTop'
 import { About } from './pages/About'
 import { Experience } from './pages/Experience'
+import { ExperienceArticle } from './pages/ExperienceArticle'
 import { Home } from './pages/Home'
 import { Journal } from './pages/Journal'
+import { JournalArticle } from './pages/JournalArticle'
 
 export default function App() {
   const location = useLocation()
@@ -21,7 +23,9 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
             <Route path="/experience" element={<Experience />} />
+            <Route path="/experience/:slug" element={<ExperienceArticle />} />
             <Route path="/journal" element={<Journal />} />
+            <Route path="/journal/:slug" element={<JournalArticle />} />
             <Route path="*" element={<Home />} />
           </Routes>
         </AnimatePresence>

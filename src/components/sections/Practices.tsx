@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { practices } from '../../data/content'
 import { Reveal } from '../Reveal'
 
@@ -19,6 +20,8 @@ export function Practices() {
               <p className="eyebrow">{practice.eyebrow}</p>
               <h3>{practice.title}</h3>
               <p>{practice.text}</p>
+              <p className="practice-theme">{practice.theme}</p>
+              <Link className="text-link" to={`/experience/${practice.slug}`}>Read the story <span aria-hidden="true">↗</span></Link>
             </Reveal>
           </article>
         ))}
